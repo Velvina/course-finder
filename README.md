@@ -31,3 +31,8 @@ Clone or download this repo and open `index.html` in your browser.
 
 ## Credits
 Images from Pixabay (https://pixabay.com).
+
+## License
+MIT © 2026 Velvina D'Cunha. You're free to use and change this code as long as
+you keep the copyright and licence notice. See [LICENSE](LICENSE).
+The images come from Pixabay and aren't covered by this licence.
