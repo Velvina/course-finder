@@ -8,6 +8,11 @@ Built from scratch with HTML, CSS and plain JavaScript as my MSc project.
 
 **Live demo:** https://velvina.github.io/course-finder/
 
+## Screenshots
+![Course Finder home page](docs/screenshots/home.jpg)
+
+![Software Engineering page with the course details card](docs/screenshots/software-engineering.jpg)
+
 ## What it does now (v1)
 - Home page with a course search box that filters as you type
 - Courses and What's Next menus in the navigation bar
