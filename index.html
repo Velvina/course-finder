@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html>
+  <head>
+    <meta charset="UTF-8"/>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="stylesheet" href="styles.css">
+    <title>Course Search Complete</title>
+  </head>
+  <body>
+    <nav id="navbar">
+      <ul id="top_menu">
+        <li><a href="index.html">Home</a></li>
+        <li><button id="course-btn" onclick="toggle('#course_menu')">Courses</button></li>
+        <li><button id="whatnext-btn" onclick="toggle('#whatnext_menu')">What's Next</button></li>
+        <li><a href="mailto:dcunhavelvina@gmail.com" target="_blank">Contact Us</a></li>
+      </ul>
+      <ul id="course_menu">
+        <li><a href="" class="course-opt">Computer Science</a></li>
+        <li><a href="software-engineering/index.html" class="course-opt">Software Engineering</a></li>
+      </ul>
+      <ul id="whatnext_menu">
+        <li><a href="#whatnext" class="course-opt">What to Pack</a></li>
+        <li><a href ="#whatnext" class="course-opt">Visa Information</a></li>
+        <li><a href ="#whatnext" class="course-opt">Accommodation</a></li>
+        <li><a href ="#whatnext" class="course-opt">Travel</a></li>
+      </ul>
+  </nav>
+    <div id="top">
+      <div class="banner-image">
+        <div class="banner_blur"></div>
+      </div>
+      <div id="banner-content">
+        <h1 class="banner-content">Course Search Complete</h1>
+        <p class="banner-sub-content">Only platform for your dream course</p>
+        <div id="search-section">
+          <input type="text" id="search-box" onkeyup="showCourse()"  placeholder="Find your course, university,...">
+          <button id="search-btn" onclick="toggle('#search-box-content')">Search</button>
+          <ul id="search-box-content">
+            <li><a href="https://www.ntu.ac.uk/">Nottingham Trent University</a></li>
+            <li><a href="#">Computer Science</a></li>
+           <li><a href="#">Digital Marketing</a></li>
+           <li><a href="software-engineering/index.html">Software Engineering</a></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <h1 class="headline"> Top Universities</h1>
+    <div id="uni-options">
+      <div class="unis">
+        <a href="https://www.ntu.ac.uk/" target="_blank"><img src="https://cdn.pixabay.com/photo/2022/05/16/05/07/nottingham-7199498_640.jpg"></a>
+    </div>
+    <div class="unis">
+      <a href="https://www.ntu.ac.uk/"><img src="https://cdn.pixabay.com/photo/2020/10/09/20/09/library-5641389_640.jpg"></a>
+    </div>
+    <div class="unis">
+      <a href="https://www.ntu.ac.uk/"><img src="https://cdn.pixabay.com/photo/2020/03/18/18/18/dublin-4945067_640.jpg"></a>
+    </div>
+    <div class="unis">
+      <a href="https://www.ntu.ac.uk/"><img src="https://cdn.pixabay.com/photo/2016/08/20/16/28/wolfenbuttel-1607919_640.jpg"></a>
+    </div>
+  </div>
+  <h1 class="headline">Popular Study Fields</h1>
+  <div id="career-options">
+    <div class="careers">
+      <img src="https://cdn.pixabay.com/photo/2021/08/04/13/06/software-developer-6521720_640.jpg">
+      <h2><a href="software-engineering/index.html">Software Engineering</a></h2>
+    </div>
+    <div class="careers">
+      <img src="https://cdn.pixabay.com/photo/2016/11/23/14/45/coding-1853305_1280.jpg">
+      <h2><a href="#">Computer Science</a></h2>
+    </div>
+    <div class="careers">
+      <img src="https://cdn.pixabay.com/photo/2016/11/03/18/19/social-media-1795578_640.jpg">
+      <h2><a href="#" target="_blank">Digital Marketing</a></h2>
+    </div>
+    <div class="careers">
+      <img src="https://cdn.pixabay.com/photo/2015/10/05/21/03/circuit-board-973311_640.jpg">
+      <h2><a href="#" target="_blank">Electronics Engineering</a></h2>
+    </div>
+    <div class="careers">
+      <img src="https://cdn.pixabay.com/photo/2014/12/02/03/11/grapes-553464_640.jpg">
+      <h2><a href="#" target="_blank">Agriculture</a></h2>
+    </div>
+      <div class="careers">
+        <img src="https://cdn.pixabay.com/photo/2017/11/26/15/16/smiley-2979107_640.jpg">
+        <h2><a href="#" target="_blank">Psychology</a></h2>
+      </div>
+      <div class="careers">
+        <img src="https://cdn.pixabay.com/photo/2013/06/24/09/17/abstract-140898_640.jpg">
+        <h2><a href="#" target="_blank">Graphic Designing</a></h2>
+      </div>
+      <div class="careers">
+        <img src="https://cdn.pixabay.com/photo/2019/03/03/14/38/hacker-4031973_640.jpg">
+        <h2><a href="#" target="_blank">Cyber Security</a></h2>
+      </div>
+      <div class="careers">
+        <img src="https://cdn.pixabay.com/photo/2015/04/12/16/33/hammer-719066_640.jpg">
+        <h2><a href="#" target="_blank">Law</a></h2>
+      </div>
+          <div class="careers">
+        <img src="https://cdn.pixabay.com/photo/2016/11/27/21/42/stock-1863880_640.jpg">
+        <h2><a href="#" target="_blank">Finance</a></h2>
+      </div>
+    </div>
+    <div class="cta">
+      <h1 class="cta-text">Still confused?</h1>
+      <h2 class="cta-sub">Drop us an email to learn more</h2>
+      <a class="cta-btn" href="mailto:dcunhavelvina@gmail.com" target="_blank">Email now</a>
+    </div>
+      <h1 class="headline">Top Locations</h1>
+      <div class="location-tab">
+        <button id="active-tab" class="tab-links" onclick="openTab(event, 'uk')">United Kingdom</button>
+        <button class="tab-links" onclick="openTab(event, 'us')">United States</button>
+        <button class="tab-links" onclick="openTab(event, 'india')">India</button>
+      </div>
+      <div id="uk" class="tab-data">
+        <h3>Nottingham</h3>
+        <p><a href="" target="_blank">Nottingham Trent University</a></p>
+      </div>
+      <div id="us" class="tab-data">
+        <h3>Bloomington</h3>
+        <p><a href="https://www.iu.edu/index.html" target="_blank">Indiana University</a></p> 
+      </div>
+
+      <div id="india" class="tab-data">
+        <h3>Maharashtra</h3>
+        <p><a href="https://www.pce.ac.in/" target="_blank">Pillai College of Engineering</a></p>
+      </div>
+      <h1 class="headline">How to Choose a Course that's right for you?</h1>
+      <div class="choose-course">
+        <div class="column">
+          <h4 class="steps">Step: 1</h4>
+          <p>Write down your skills and qualifications?</p>
+          <h4 class="steps">Step: 3</h4>
+          <p>Combine your skills and interest into a resume.</p>
+        </div>
+        <div class="column">
+          <h4 class="steps">Step: 2</h4>
+          <p>Write down your interests. Do they coincide with your skills?</p>
+          <h4 class="steps">Step: 4</h4>
+          <p>Get your search going.</p>
+        </div>
+      </div>
+      <div id="quiz">
+      <button id="quiz-btn" onclick="toggle('#quiz-list')">Pick a Quiz</button>
+      <ul id="quiz-list">
+        <li><a href="https://www.ucas.com/explore/career-compass" target="_blank">UCAS Career Quiz</a></li>
+        <li><a href="https://www.princetonreview.com/quiz/career-quiz" target="_blank">Princeton Review Quiz</a></li>
+        <li><a href="https://www.careerexplorer.com/assessments/">Career Explorer Quiz</a></li>
+      </ul>
+      </div> 
+      <div class="cta">
+      <h1 class="cta-text">Still confused?</h1>
+      <h2 class="cta-sub">Drop us an email to learn more</h2>
+      <a class="cta-btn" href="mailto:dcunhavelvina@gmail.com" target="_blank">Email now</a>
+      </div>
+      <h2 class="headline" id="whatnext">What's Next</h2>
+      <div class="whatnext">
+        <div class="column">
+          <button class="collapse" onclick="toggle('.collapse-content-pack')">What to Pack</button>
+          <ul class="collapse-content-pack">
+            <li><a href="https://www.youtube.com/watch?v=ZYAiA8BpyGM" target="_blank">UK</a></li>
+            <li><a href="https://www.youtube.com/watch?v=7nE8Xcd7zG8">US</a></li>
+            <li><a href="https://www.youtube.com/watch?v=8NR-nGaZQo8">Canada</a></li>
+          </ul>
+          <button class="collapse" onclick="toggle('.collapse-content-visa')">Visa Information</button>
+          <ul class="collapse-content-visa">
+            <li><a href="https://www.gov.uk/" target="_blank">UK</a></li>
+            <li><a href="https://travel.state.gov/content/travel.html" target="_blank">US</a></li>
+            <li><a href="https://www.canada.ca/en.html" target="_blank">Canada</a></li>
+          </ul>
+        </div>
+        <div class="column">
+          <button class="collapse" onclick="toggle('.collapse-content-acco')">Accommodation</button>
+          <ul class="collapse-content-acco">
+            <li>For UK: <a href="#">Uniacco.uk</a></li>
+            <li><a href="#">UniStudents</a></li>
+            <li><a href="#">StudentPlace</a></li>
+          </ul>
+          <button class="collapse" onclick="toggle('.collapse-content-travel')">Travel</button>
+          <ul class="collapse-content-travel">
+            <li><a href="#">Flights</a></li>
+            <li><a href="#">Bus</a></li>
+            <li><a href="#">Train</a></li>
+          </ul>
+        </div>
+      </div>
+      <div id="footer">
+        <p>Designed and Developed by Velvina D'Cunha</p>
+      </div>
+    <script src="script.js"></script>
+  </body>
+</html>

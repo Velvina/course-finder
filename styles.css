@@ -1,0 +1,392 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: verdana;
+}
+
+#navbar {
+  position: fixed;
+  text-align: center;
+  font-family: verdana;
+  width: 100%;
+  background-color: #262223;
+  padding: 20px 10px 20px 10px;
+  z-index: 3;
+  font-size: 20px;
+}
+
+#top_menu > li {
+  list-style-type: none;
+  display: inline;
+  padding-right: 20px;
+  font-size: 20px;
+}
+#top_menu > li > a {
+  color: #DFC5B6;
+  text-decoration: none;
+}
+#top_menu > li > a:hover {
+  color: #FFF;
+}
+#top_menu > li > button {
+  font-size: 20px;
+  text-decoration: none;
+}
+#course-btn, #whatnext-btn {
+  border: none;
+  background-color: #262223;
+  color: #DFC5B6;
+  font-size: 20px;
+  text-decoration: none;
+}
+#course-btn:hover {
+  cursor: pointer;
+  color: #FFF;
+}
+#whatnext-btn:hover {
+  cursor: pointer;
+  color: #FFF;
+}
+#course_menu, #whatnext_menu {
+  list-style-type: none;
+  padding: 30px;
+  display: none;
+}
+#course_menu > li > a {
+  color: #DFC5B6 ;
+  text-decoration: none;
+}
+#course_menu > li > a:hover {
+  color: #FFF;
+}
+
+#whatnext_menu > li > a {
+  color: #DFC5B6 ;
+  text-decoration: none;
+}
+#whatnext_menu > li > a:hover {
+  color: #FFF;
+}
+
+#top {
+  padding-top: 60px;
+}
+
+.banner-image {
+  background-image: url('https://cdn.pixabay.com/photo/2016/11/29/13/24/coffee-1869820_1280.jpg');
+  width: 100%;
+  height: 500px;
+  background-repeat: no-repeat;
+  background-position: center;
+  background-size: cover;
+}
+
+.banner_blur {
+  backdrop-filter: blur(5px);
+  position: absolute;
+  width: 100%;
+  height: 500px;
+  z-index: 0;
+}
+
+#banner-content {
+  position: absolute;
+  width: 100%;
+  text-align: center;
+  margin-top: -250px;
+  z-index: 2;
+  font-family: verdana;
+}
+.banner-sub-content {
+  margin-top: 10px;
+  margin-bottom: 10px;
+}
+#search-section {
+  margin: auto;
+  width: 350px;
+}
+#search-box {
+  border: 2px solid #000;
+  padding: 10px;
+  width: 350px;
+}
+#search-btn {
+  position: relative;
+  top: -38px;
+  left: 142px;
+  border: none;
+  background-color: #b76138;
+  padding: 10px;
+  color:#FFF;
+}
+#search-btn:hover {
+  cursor: pointer;
+}
+#search-box-content {
+  list-style-type: none;
+  padding: 0;
+  margin-top: -40px;
+  display: none;
+}
+#search-box-content li a {
+  border: 1px solid #ddd;
+  margin-top: -1px;
+  background-color: #DFC5B6;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  display: block;
+}
+#search-box-content li a:hover:not(.header) {
+  background-color: #262223;
+  color: #FFF
+}
+
+.headline {
+  text-align: center;
+  padding: 20px 30px;
+  font-family: verdana;
+  background: #262223;
+  color: #DFC5B6;
+}
+
+#career-options, #uni-options {
+  justify-content: center;
+  display: flex;
+  flex-flow: row wrap;
+  width: 100%;
+  background: #DFC5B6;
+  padding: 20px;
+}
+
+.careers {
+  display: inline-block;
+  font-size: 10px;
+  margin-right: 15px;
+  margin-bottom: 20px;
+  padding: 5px;
+  text-decoration: none;
+  color: black;
+  width: auto;
+  font-family: verdana;
+}
+
+.careers > img {
+  display: block;
+  margin-right: auto;
+  margin-left: auto;
+  margin-bottom: 10px;
+  width: 250px;
+  height: 150px;
+}
+.careers > h2 {
+  text-align: center;
+}
+.careers h2 a {
+  text-decoration: none;
+  color: #262223;
+}
+
+.unis > a > img {
+  display: block;
+  margin-right: 20px;
+  margin-left: auto;
+  width: auto;
+  height: 120px;
+  position: relative;
+}
+
+.cta {
+  background-color: #b76138;
+  width: auto;
+  height: 150px;
+  padding: 30px 50px;
+}
+.cta-text {
+  color: #262223;
+  font-size: 40px;
+  margin-left: 200px;
+}
+.cta-sub {
+  color: #FFF;
+  margin-left: 100px;
+}
+.cta-btn{
+  border-color: #262223;
+  float: right;
+  width: 200px;
+  height: 50px;
+  margin-top: -55px;
+  margin-right: 100px;
+  background: #DFC5B6;
+  display: inline-block;
+  text-align: center;
+  line-height: 50px;
+  border: 2px solid #262223;
+  color: #262223;
+  text-decoration: none;
+}
+
+/*Location Tab Section*/
+.location-tab {
+  overflow: hidden;
+  border: 1px solid #ccc;
+  background-color: #262223;
+}
+
+/* Style the buttons inside the tab */
+.location-tab button {
+  background-color: inherit;
+  float: left;
+  border: none;
+  outline: none;
+  cursor: pointer;
+  padding: 14px 16px;
+  transition: 0.3s;
+  font-size: 17px;
+  color: #DFC5B6;
+}
+
+/* Change background color of buttons on hover */
+.location-tab button:hover {
+  background-color: #FFF;
+  color: #262223;
+}
+
+/* Create an active/current tablink class */
+.location-tab button.active {
+  background-color: #fff;
+  color: #262223;
+}
+
+/* Create an active/current tablink class */
+#uk {
+  display: block;
+}
+
+/* Style the tab content */
+.tab-data {
+  display: none;
+  padding: 6px 12px;
+  border: 1px solid #ccc;
+  border-top: none;
+  background-color: #DFC5B6;
+}
+.tab-data h3 {
+  padding: 10px;
+  color: #262223;
+} 
+.tab-data a {
+  text-decoration: none;
+  color: #262223;
+  padding: 10px;
+}
+.tab-data a:hover {
+  color: #FFF;
+}
+
+.choose-course, .whatnext {
+  display: flex;
+}
+
+.column {
+  flex: 50%;
+  padding: 10px;
+  height: 250px;
+  background-color: #DFC5B6;
+}
+.column h4 {
+  font-size: 20px;
+}
+.steps {
+  margin-bottom: 10px;
+  padding: 10px;
+}
+
+#quiz {
+  display: flex;
+  padding-bottom: 20px;
+  justify-content: center;
+  background-color: #DFC5B6;
+}
+#quiz button {
+  width: 200px;
+  height: 50px;
+  background-color: #b76138 ;
+  color: #FFF;
+  cursor: pointer;
+}
+#quiz-list {
+  list-style-type: none;
+  padding: 0;
+  margin-left: -215px;
+  margin-top: 55px;
+  display: none;
+  border: 2px solid;
+}
+#quiz-list li a {
+  border: 1px solid #ddd;
+  margin-top: -1px;
+  background-color: #DFC5B6;
+  padding: 12px;
+  text-decoration: none;
+  font-size: 18px;
+  color: black;
+  display: block;
+}
+#quiz-list li a:hover:not(.header) {
+  background-color: #262223;
+  color: #FFF
+}
+
+.whatnext {
+  height: 300px;
+  background-color: #DFC5B6;
+}
+
+.collapse {
+  background-color: #b76138;
+  color: #FFF;
+  cursor: pointer;
+  padding: 18px;
+  width: 100%;
+  border: none;
+  text-align: left;
+  outline: none;
+  font-size: 15px;
+}
+
+.active, .collapse:hover {
+  background-color: #000;
+}
+.collapse-content-pack, .collapse-content-visa, .collapse-content-acco, .collapse-content-travel {
+  padding: 10px;
+  list-style-type: none;
+  display: none;
+  
+}
+.collapse-content-visa li, .collapse-content-pack li, .collapse-content-acco li, .collapse-content-travel li {
+  margin: 10px;
+}
+.collapse-content-pack li:hover, .collapse-content-visa li:hover, .collapse-content-acco li:hover, .collapse-content-travel li:hover {
+  background-color: #b76138;
+}
+.collapse-content-pack li a, .collapse-content-visa li a, .collapse-content-acco li a, .collapse-content-travel li a {
+  margin-bottom: 10px;
+  overflow: hidden;
+  text-decoration: none;
+  color: #DFC5B6;
+}
+
+
+#footer {
+   left: 0;
+   bottom: 0;
+   width: 100%;
+   background-color: #b76138;
+   color: white;
+   text-align: center;
+   z-index: 2;
+}
